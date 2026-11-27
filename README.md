@@ -44,7 +44,7 @@ Proyecto universitario, es un sistema de gestion de controles de seguridad que p
 Implementacion de APIs para administracion de una cigarreria.
 
 ### 	[SIGAPI](https://github.com/heriberrto/parcialDesarrollo)
-Proyecto titulado Titulado que permite la administracion de proyectos integradores,actividades, periodos academicos, etc., que permite la subida de archivos de evidencia usado por docentes y estudiantes en un contexto universitario como plataforma centralizada.
+Proyecto SIGAPI que permite la administracion de proyectos integradores,actividades, periodos academicos, etc., que permite la subida de archivos de evidencia usado por docentes y estudiantes en un contexto universitario como plataforma centralizada.
 
 ### 	[PAPERS.CO](https://gitlab.com/agomeza2-papers/papers-co)(colaborador)
 
