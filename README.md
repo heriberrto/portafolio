@@ -13,7 +13,7 @@ I build REST APIs and web applications with Python and TypeScript, and apply sec
 - **Backend and APIs:** Python (FastAPI, Flask), TypeScript, Node.js, PHP, REST APIs
 - **Frontend:** React, Next.js, HTML, CSS, JavaScript
 - **Databases:** PostgreSQL, MySQL
-- **DevOps:** Docker, CI/CD, Render, Git/GitHub, GitLab
+- **DevOps:** Docker, Kubernetes, CI/CD, Render, Git/GitHub, GitLab
 - **Security:** SAST and DAST (MobSF, Burp Suite), ISO 27001 controls, role-based access control
 - **Other languages:** Java, Kotlin, C# (Unity)
 
