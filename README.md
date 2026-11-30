@@ -1,57 +1,51 @@
-# Hola, soy Heriberto Perez Belandria 👋
+# Hi, I'm Heriberto Perez Belandria 👋
 
-Desarrollador Full Stack especializado en manejo de bases de datos, python, desarrollo web y java.
+**Junior Software Developer | API Integration | Security-minded**
 
-## 🚀 Sobre mí
+## 🚀 About me
 
-Estudiante universitario de noveno semestre, con sólida formación en desarrollo de software, bases de datos y redes con experiencia en proyectos de programación en java, Python, typescript, javascript y Unity, así como desarrollo web con WordPress, asi como una pasantia de 6 meses en la empresa CITEC: Corporación de Ingeniería, Tecnología y Desarrollo. Ingles avanzado y alta capacidad de aprendizaje, orientado a trabajo en equipo y aportar soluciones. 
+Systems Engineering student at Universidad de San Buenaventura (Bogotá, Colombia), graduating in June 2027. During a six-month internship at CITEC I integrated the **Addi and PSE payment APIs** into a React/TypeScript application, took both integrations to **production**, and presented technical demos to each provider's team. *(The code belongs to my employer and is private.)*
 
-## 🛠️ Tecnologías
+I build REST APIs and web applications with Python and TypeScript, and apply security practices (SAST, DAST, ISO 27001 controls) to my own projects. I use AI tools (Claude, ChatGPT, Gemini) in my daily workflow and always review what they generate. English: C1.
 
-- JavaScript
-- TypeScript
-- React
-- Node.js
-- PostgreSQL
-- Python
-- NextJS
-- MySQL
-- Docker
-- Kubernetes
-- HTML
-- Javascript
-- CSS
-- Kotlin
+## 🛠️ Technologies
 
-## 📌 Proyectos Destacados
+- **Backend and APIs:** Python (FastAPI, Flask), TypeScript, Node.js, PHP, REST APIs
+- **Frontend:** React, Next.js, HTML, CSS, JavaScript
+- **Databases:** PostgreSQL, MySQL
+- **DevOps:** Docker, CI/CD, Render, Git/GitHub, GitLab
+- **Security:** SAST and DAST (MobSF, Burp Suite), ISO 27001 controls, role-based access control
+- **Other languages:** Java, Kotlin, C# (Unity)
 
-### 	[Acadflow](https://github.com/heriberrto/acadflow)
-Proyecto titulado Acadflow que permite la administracion de docentes y estudiantes en un contexto universitario.
+## 📌 Featured Projects
 
-* Usa MySQL para manejar los usuarios tanto con el rol de estudiantes como rol de docentes
-* Se cuenta con un rol de administrador para monitorear estudiantes y docentes, asi como modificar y revocar roles.
+### [Acadflow](https://github.com/heriberrto/acadflow)
+A project called Acadflow that manages teachers and students in a university context.
 
-### [Gestion de sistemas de seguridad](https://github.com/el-tiji/sistemas_de_seguridad)
-Proyecto universitario, es un sistema de gestion de controles de seguridad que permite la insercion de controles en acordanza con la ISO27001 y la creacion de declaraciones de aplicabilidad 
+* Uses MySQL to manage users with both student and teacher roles
+* Includes an administrator role to monitor students and teachers, as well as modify and revoke roles.
 
-* CI/CD en docker
-* base de datos en postgres
-* Desplegado en render
-* Enlace: https://sistemas-de-seguridad.onrender.com
+### [Security Systems Management](https://github.com/el-tiji/sistemas_de_seguridad)
+A university project: a security controls management system that allows controls to be entered in accordance with ISO 27001 and statements of applicability to be created.
+
+* CI/CD in Docker
+* PostgreSQL database
+* Deployed on Render
+* Link: https://sistemas-de-seguridad.onrender.com
 
 
-### [Implementacion de APIs](https://github.com/heriberrto/implementacion-APIs)
+### [API Implementation](https://github.com/heriberrto/implementacion-APIs)
 
-Implementacion de APIs para administracion de una cigarreria.
+API implementation for managing a cigarette shop.
 
-### 	[SIGAPI](https://github.com/heriberrto/parcialDesarrollo)
-Proyecto SIGAPI que permite la administracion de proyectos integradores,actividades, periodos academicos, etc., que permite la subida de archivos de evidencia usado por docentes y estudiantes en un contexto universitario como plataforma centralizada.
+### [SIGAPI](https://github.com/heriberrto/parcialDesarrollo)
+The SIGAPI project manages integrative projects, activities, academic periods, etc., and allows evidence files to be uploaded. It is used by teachers and students in a university context as a centralized platform.
 
-### 	[PAPERS.CO](https://gitlab.com/agomeza2-papers/papers-co)(colaborador)
+### [PAPERS.CO](https://gitlab.com/agomeza2-papers/papers-co) (collaborator)
 
-Proyecto titulado Papers.co que permite buscar articulos colombianos por medio de una barra buscadora como google
+A project called Papers.co that lets users search Colombian articles through a search bar, like Google.
 
-## 📫 Contacto
+## 📫 Contact
 
 - LinkedIn: https://www.linkedin.com/in/heriberto-perez-belandria-8a9664202/
 - Email: heribertp12@gmail.com
